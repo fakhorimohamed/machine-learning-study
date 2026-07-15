@@ -1,0 +1,44 @@
+# ==========================================
+# Hands-On Machine Learning Requirements
+# Google Colab Edition
+# ==========================================
+
+# Core scientific libraries
+numpy
+pandas
+matplotlib
+scipy
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Deep Learning
+tensorflow
+tensorboard
+tensorflow-datasets
+tensorflow-hub
+tensorflow-probability
+
+# Natural Language Processing
+transformers
+nltk
+ftfy
+urlextract
+
+# Reinforcement Learning
+gymnasium
+tf-agents
+
+# Computer Vision
+opencv-python
+Pillow
+
+# Utilities
+requests
+joblib
+tqdm
+ipywidgets
+graphviz
+nbdime
+numexpr
