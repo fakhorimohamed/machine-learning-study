@@ -14,3 +14,7 @@ __pycache__/
 # Trained models
 Models/
 *.pkl
+
+# Jupyter temporary notebooks
+notebooks/.virtual_documents/
+.ipynb_checkpoints/
